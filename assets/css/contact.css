@@ -1,0 +1,368 @@
+
+/* ==============================
+   CONTACT HERO
+============================== */
+
+.contact-hero {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 95px 7% 100px;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.contact-hero-content {
+    max-width: 570px;
+}
+
+.contact-hero-content .small-heading,
+.contact-heading .small-heading,
+.form-heading .small-heading,
+.contact-closing .small-heading {
+    color: #9A7553;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.contact-hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 66px);
+    font-weight: normal;
+    line-height: 1.15;
+    color: #35151C;
+    margin-bottom: 25px;
+}
+
+.contact-hero-content h1 span {
+    display: block;
+    color: #9A7553;
+    font-style: italic;
+}
+
+.contact-hero-content > p:not(.small-heading) {
+    color: #756B65;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 510px;
+    margin-bottom: 32px;
+}
+
+.contact-hero-image {
+    height: 470px;
+    overflow: hidden;
+}
+
+.contact-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* ==============================
+   CONTACT INFORMATION
+============================== */
+
+.contact-section {
+    background-color: #EFE7DD;
+    padding: 95px 7%;
+}
+
+.contact-heading {
+    max-width: 650px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.contact-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    color: #35151C;
+    margin-bottom: 17px;
+}
+
+.contact-heading > p:last-child {
+    color: #756B65;
+    line-height: 1.8;
+}
+
+.contact-layout {
+    max-width: 1150px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 75px;
+    align-items: start;
+}
+
+
+/* ==============================
+   CONTACT DETAILS
+============================== */
+
+.contact-details {
+    padding-top: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+
+    padding: 25px 0;
+    border-bottom: 1px solid #D8C9BA;
+}
+
+.contact-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #4B2028;
+    color: #F7F3EC;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.contact-item h3 {
+    font-size: 16px;
+    color: #35151C;
+    margin-bottom: 9px;
+}
+
+.contact-item p,
+.contact-item a {
+    color: #756B65;
+    font-size: 14px;
+    line-height: 1.7;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: #9A7553;
+}
+
+
+/* ==============================
+   CONTACT FORM
+============================== */
+
+.contact-form-container {
+    background-color: #F7F3EC;
+    padding: 45px;
+    border: 1px solid #E4D9CE;
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: #35151C;
+    margin-bottom: 12px;
+}
+
+.form-heading > p:last-child {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #756B65;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #35151C;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px 16px;
+
+    border: 1px solid #D9CEC3;
+    background-color: #FFFFFF;
+
+    color: #292321;
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input {
+    height: 50px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 145px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #9A7553;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #A49A92;
+}
+
+.submit-button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    align-self: flex-start;
+}
+
+
+/* ==============================
+   CLOSING SECTION
+============================== */
+
+.contact-closing {
+    background-color: #35151C;
+    color: #F7F3EC;
+
+    text-align: center;
+    padding: 90px 7%;
+}
+
+.contact-closing .small-heading {
+    color: #C19A6B;
+}
+
+.contact-closing h2 {
+    max-width: 720px;
+    margin: 0 auto 30px;
+
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    line-height: 1.4;
+}
+
+.closing-link {
+    color: #D5B58F;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 1px solid #D5B58F;
+    padding-bottom: 5px;
+}
+
+.closing-link:hover {
+    color: #FFFFFF;
+}
+
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 850px) {
+
+    .contact-hero {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 40px;
+        padding: 75px 6%;
+    }
+
+    .contact-hero-image {
+        height: 390px;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-details {
+        padding-top: 0;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 600px) {
+
+    .contact-hero {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+        gap: 35px;
+    }
+
+    .contact-hero-content h1 {
+        font-size: 43px;
+    }
+
+    .contact-hero-image {
+        height: 350px;
+    }
+
+    .contact-section {
+        padding: 65px 6%;
+    }
+
+    .contact-heading {
+        margin-bottom: 40px;
+    }
+
+    .contact-heading h2 {
+        font-size: 30px;
+    }
+
+    .contact-form-container {
+        padding: 25px 20px;
+    }
+
+    .form-heading h2 {
+        font-size: 28px;
+    }
+
+    .contact-closing {
+        padding: 65px 6%;
+    }
+
+    .contact-closing h2 {
+        font-size: 29px;
+    }
+
+    .submit-button {
+        width: 100%;
+    }
+
+}
