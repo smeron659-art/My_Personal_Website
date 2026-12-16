@@ -15,7 +15,7 @@
 }
 
 .hero-content h1 {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: Georgia, serif;
     font-size: 57px;
     line-height: 1.2;
     margin-bottom: 18px;
@@ -138,7 +138,7 @@
 }
 
 .explore-card h3 {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: Georgia, serif;
     color: var(--burgundy);
     font-size: 24px;
     margin: 14px 0 10px;
@@ -169,7 +169,7 @@
 .quote h2 {
     max-width: 780px;
     margin: auto;
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: Georgia, serif;
     font-size: 34px;
     line-height: 1.5;
 }
@@ -190,7 +190,7 @@
 }
 
 .contact-preview h2 {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: Georgia, serif;
     color: var(--burgundy);
     font-size: 34px;
 }

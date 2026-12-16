@@ -1,464 +1,120 @@
-
-
+.dream-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 7%;
+    color: #292321;
+}
 
 .dream-hero {
-    max-width: 1250px;
-    margin: auto;
-    padding: 95px 7%;
-
     display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: 1fr 320px;
     align-items: center;
-    gap: 80px;
+    gap: 60px;
+    padding-bottom: 55px;
+    border-bottom: 1px solid #e5dace;
 }
 
-.dream-hero-content {
-    max-width: 580px;
+.dream-hero .eyebrow {
+    margin-bottom: 12px;
 }
 
-.dream-hero-content .small-heading,
-.dream-intro .small-heading,
-.section-heading .small-heading,
-.dream-life .small-heading,
-.dream-promise .small-heading,
-.dream-closing .small-heading {
-    color: #9A7553;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
-
-.dream-hero-content h1 {
+.dream-hero h1 {
+    color: #35151c;
     font-family: Georgia, serif;
-    font-size: clamp(43px, 5vw, 67px);
-    font-weight: normal;
+    font-size: clamp(38px, 6vw, 58px);
     line-height: 1.15;
-    color: #35151C;
-    margin-bottom: 25px;
+    margin-bottom: 18px;
 }
 
-.dream-hero-content h1 span {
-    display: block;
-    color: #9A7553;
-    font-style: italic;
-}
-
-.dream-hero-content > p:not(.small-heading) {
-    color: #756B65;
+.dream-hero-content > p:last-child {
+    max-width: 600px;
+    color: #756b65;
     font-size: 16px;
-    line-height: 1.9;
-    margin-bottom: 32px;
-}
-
-.dream-hero-image {
-    height: 470px;
-    overflow: hidden;
-}
-
-.dream-hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-}
-
-
-/* ==============================
-   INTRODUCTION
-============================== */
-
-.dream-intro {
-    background-color: #EFE7DD;
-    padding: 80px 10%;
-
-    display: grid;
-    grid-template-columns: 1.3fr 0.7fr;
-    align-items: center;
-    gap: 80px;
-}
-
-.dream-intro-content {
-    max-width: 650px;
-}
-
-.dream-intro-content h2 {
-    font-family: Georgia, serif;
-    color: #35151C;
-    font-size: 38px;
-    font-weight: normal;
-    line-height: 1.35;
-    margin-bottom: 20px;
-}
-
-.dream-intro-content > p:last-child {
-    color: #756B65;
-    line-height: 1.9;
-    font-size: 15px;
-}
-
-.dream-intro-note {
-    border-left: 2px solid #B58B5B;
-    padding: 10px 0 10px 30px;
-}
-
-.dream-intro-note span {
-    color: #9A7553;
-    font-size: 13px;
-    letter-spacing: 2px;
-}
-
-.dream-intro-note p {
-    font-family: Georgia, serif;
-    font-size: 23px;
-    color: #35151C;
-    line-height: 1.6;
-    margin-top: 15px;
-}
-
-
-/* ==============================
-   DREAM CARDS
-============================== */
-
-.dreams-section {
-    max-width: 1250px;
-    margin: auto;
-    padding: 100px 7%;
-}
-
-.section-heading {
-    text-align: center;
-    max-width: 650px;
-    margin: 0 auto 55px;
-}
-
-.section-heading h2 {
-    font-family: Georgia, serif;
-    font-size: 40px;
-    font-weight: normal;
-    color: #35151C;
-    margin-bottom: 17px;
-}
-
-.section-heading > p:last-child {
-    color: #756B65;
-    font-size: 15px;
     line-height: 1.8;
 }
 
-.dreams-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-}
-
-.dream-card {
-    padding: 35px;
-    border: 1px solid #E6DCD2;
-    background-color: #FFFFFF;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.dream-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(53, 21, 28, 0.07);
-}
-
-.dream-number {
-    display: block;
-    color: #B58B5B;
-    font-size: 13px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
-}
-
-.dream-card h3 {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    font-weight: normal;
-    color: #35151C;
-    margin-bottom: 15px;
-}
-
-.dream-card p {
-    color: #756B65;
-    font-size: 14px;
-    line-height: 1.9;
-    margin-bottom: 25px;
-}
-
-.dream-category {
-    color: #9A7553;
-    font-size: 10px;
-    letter-spacing: 2px;
-    font-weight: 600;
-}
-
-
-/* ==============================
-   DREAM LIFE
-============================== */
-
-.dream-life {
-    background-color: #F0E9E0;
-    padding: 85px 10%;
-
-    display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
-    align-items: center;
-    gap: 75px;
-}
-
-.dream-life-image {
-    height: 420px;
-    overflow: hidden;
-}
-
-.dream-life-image img {
+.dream-photo {
     width: 100%;
-    height: 100%;
+    height: 360px;
     object-fit: cover;
+    border-radius: 4px;
 }
 
-.dream-life-content h2 {
+.dream-section {
+    max-width: 900px;
+    padding: 45px 0;
+    border-bottom: 1px solid #e5dace;
+}
+
+.dream-section h2,
+.dream-next h2 {
+    color: #35151c;
     font-family: Georgia, serif;
-    font-size: 39px;
-    font-weight: normal;
-    color: #35151C;
-    line-height: 1.3;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.dream-section > p,
+.dream-next p {
+    max-width: 760px;
+    color: #756b65;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.dream-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.dream-list article {
+    padding: 25px;
+    background: #f7f3ec;
+    border: 1px solid #e5dace;
+}
+
+.dream-list h3 {
+    color: #35151c;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.dream-list p {
+    color: #756b65;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.dream-next {
+    padding: 55px 0 20px;
+}
+
+.dream-next p {
     margin-bottom: 22px;
 }
 
-.dream-life-content p {
-    color: #756B65;
-    font-size: 15px;
-    line-height: 1.9;
-    margin-bottom: 17px;
-}
-
-
-/* ==============================
-   FUTURE SELF
-============================== */
-
-.future-section {
-    max-width: 1250px;
-    margin: auto;
-    padding: 100px 7%;
-}
-
-.future-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
-}
-
-.future-item {
-    border-top: 1px solid #DCCFC2;
-    padding-top: 25px;
-}
-
-.future-item span {
-    color: #B58B5B;
-    font-size: 13px;
-    letter-spacing: 2px;
-}
-
-.future-item h3 {
-    font-family: Georgia, serif;
-    color: #35151C;
-    font-size: 22px;
-    font-weight: normal;
-    margin: 18px 0 12px;
-}
-
-.future-item p {
-    color: #756B65;
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-
-/* ==============================
-   PROMISE SECTION
-============================== */
-
-.dream-promise {
-    background-color: #EFE7DD;
-    text-align: center;
-    padding: 85px 10%;
-}
-
-.dream-promise h2 {
-    max-width: 850px;
-    margin: auto;
-
-    font-family: Georgia, serif;
-    font-size: 34px;
-    font-weight: normal;
-    line-height: 1.5;
-    color: #35151C;
-}
-
-.dream-promise > p:last-child {
-    color: #756B65;
-    font-size: 14px;
-    margin-top: 25px;
-}
-
-
-/* ==============================
-   CLOSING SECTION
-============================== */
-
-.dream-closing {
-    background-color: #35151C;
-    text-align: center;
-    padding: 90px 8%;
-    color: #F7F3EC;
-}
-
-.dream-closing .small-heading {
-    color: #C19A6B;
-}
-
-.dream-closing h2 {
-    max-width: 750px;
-    margin: 0 auto 30px;
-
-    font-family: Georgia, serif;
-    font-size: 37px;
-    font-weight: normal;
-    line-height: 1.45;
-}
-
-.closing-link {
-    display: inline-block;
-    color: #D5B58F;
-    text-decoration: none;
-    font-size: 14px;
-    border-bottom: 1px solid #D5B58F;
-    padding-bottom: 6px;
-}
-
-.closing-link:hover {
-    color: #FFFFFF;
-}
-
-
-/* ==============================
-   TABLET
-============================== */
-
-@media (max-width: 900px) {
+@media (max-width: 700px) {
+    .dream-page {
+        padding: 40px 7%;
+    }
 
     .dream-hero {
-        gap: 40px;
-    }
-
-    .dream-intro {
-        gap: 40px;
-        padding: 75px 7%;
-    }
-
-    .dream-life {
-        gap: 40px;
-        padding: 75px 7%;
-    }
-
-    .future-grid {
-        grid-template-columns: repeat(2, 1fr);
-        row-gap: 40px;
-    }
-
-}
-
-
-/* ==============================
-   MOBILE
-============================== */
-
-@media (max-width: 600px) {
-
-    .dream-hero {
-        grid-template-columns: 1fr;
-        padding: 60px 6%;
-        gap: 35px;
-    }
-
-    .dream-hero-content h1 {
-        font-size: 43px;
-    }
-
-    .dream-hero-image {
-        height: 350px;
-    }
-
-    .dream-intro {
-        grid-template-columns: 1fr;
-        padding: 65px 7%;
-        gap: 35px;
-    }
-
-    .dream-intro-content h2 {
-        font-size: 31px;
-    }
-
-    .dream-intro-note p {
-        font-size: 21px;
-    }
-
-    .dreams-section,
-    .future-section {
-        padding: 70px 6%;
-    }
-
-    .section-heading h2 {
-        font-size: 32px;
-    }
-
-    .dreams-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .dream-card {
-        padding: 28px;
-    }
-
-    .dream-life {
-        grid-template-columns: 1fr;
-        padding: 65px 7%;
-        gap: 35px;
-    }
-
-    .dream-life-image {
-        height: 300px;
-    }
-
-    .dream-life-content h2 {
-        font-size: 32px;
-    }
-
-    .future-grid {
         grid-template-columns: 1fr;
         gap: 30px;
     }
 
-    .dream-promise {
-        padding: 65px 7%;
+    .dream-photo {
+        height: 320px;
     }
 
-    .dream-promise h2 {
-        font-size: 27px;
+    .dream-list {
+        grid-template-columns: 1fr;
     }
 
-    .dream-closing {
-        padding: 65px 7%;
+    .dream-section h2,
+    .dream-next h2 {
+        font-size: 28px;
     }
-
-    .dream-closing h2 {
-        font-size: 29px;
-    }
-
 }

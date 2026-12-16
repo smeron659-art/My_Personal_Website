@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -13,349 +12,160 @@
 </head>
 
 <body>
-
-    <!-- Header -->
     <header class="header">
         <nav class="nav-container">
-
             <a href="../index.html" class="logo">Meron<span>.</span></a>
 
-            <button class="menu-button" id="menuButton"
-                aria-label="Toggle navigation" aria-expanded="false">
-                ☰
+            <button class="menu-button" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">
+                &#9776;
             </button>
 
             <ul class="navigation" id="navigation">
-                <a href="../index.html" >Home</a>
-            <a href="about.html">About</a>
-            <a href="story.html">My Story</a>
-            <a href="journey.html">Journey</a>
-            <a href="interests.html">Interests</a>
-            <a href="work.html" class="active">My Work</a>
-                            <li><a href="dream.html"> My Dream </a></li>
-
-            <a href="contact.html" class="contact-link">Contact</a>
-
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="journey.html">Journey</a></li>
+                <li><a href="interests.html">Interests</a></li>
+                <li><a href="work.html" class="active">My Work</a></li>
+                <li><a href="dream.html">My Dream</a></li>
+                <li><a href="contact.html" class="contact-link">Contact</a></li>
             </ul>
-
         </nav>
     </header>
 
-
-    <main>
-
-        <!-- Hero Section -->
+    <main class="work-page">
         <section class="work-hero">
-
             <div class="work-hero-content">
-
-                <span class="eyebrow">MY PROJECTS & CREATIVE WORK</span>
-
-                <h1>
-                    Ideas turned<br>
-                    into <span>reality.</span>
-                </h1>
-
+                <p class="eyebrow">Projects</p>
+                <h1>My Work</h1>
                 <p>
-                    Welcome to my work space. Here I share projects,
-                    ideas, and digital experiences that I have been
-                    developing as I continue learning and growing
-                    in software engineering.
+                    This page presents selected projects I have worked on while
+                    learning software engineering and web development.
                 </p>
-
-                <a href="#projects" class="button">
-                    Explore My Projects
-                </a>
-
+                <a href="#projects" class="button">View Projects</a>
             </div>
 
-            <div class="work-hero-image">
-                <img
-                    src="../assets/images/projects/workspace.jpg"
-                    alt="Software development workspace">
-
-                <div class="work-image-caption">
-                    <span>LEARN</span>
-                    <span>BUILD</span>
-                    <span>IMPROVE</span>
-                </div>
-            </div>
-
+            <img
+                class="work-hero-image"
+                src="../assets/images/gallery/git.png"
+                alt="Git version control illustration">
         </section>
 
-
-        <!-- Introduction -->
-        <section class="work-intro">
-
-            <div class="work-intro-number">
-                <span>01</span>
-                <p>MY CREATIVE PROCESS</p>
-            </div>
-
-            <div class="work-intro-content">
-
-                <h2>
-                    Every project is an
-                    <span>opportunity to grow.</span>
-                </h2>
-
-                <p>
-                    I believe the best way to improve my technical skills
-                    is through practical experience. Working on projects
-                    allows me to explore ideas, understand problems,
-                    develop solutions, and learn from challenges.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- Projects Section -->
         <section class="projects-section" id="projects">
-
-            <div class="projects-heading">
-
-                <div>
-                    <span class="eyebrow">SELECTED PROJECTS</span>
-                    <h2>Things I've been building.</h2>
-                </div>
-
-                <p>
-                    A selection of my learning and development projects.
-                </p>
-
-            </div>
-
-
-            <!-- Project 1: BetLink -->
-            <article class="project-item">
-
-                <div class="project-image">
-                    <img
-                        src="../assets/images/projects/logo.png"
-                        alt="BetLink housing request application">
-                </div>
-
-                <div class="project-content">
-
-                    <span class="project-number">PROJECT 01</span>
-
-                    <h3>BetLink</h3>
-
-                    <p class="project-type">
-                        Housing Request Application
-                    </p>
-
-                    <p class="project-description">
-                        BetLink is a housing request application designed
-                        to connect tenants who need rental housing with
-                        landlords who can respond to their requests.
-                        The project focuses on making the housing search
-                        process more organized and accessible.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>React Native</span>
-                        <span>Expo</span>
-                        <span>Convex</span>
-                    </div>
-
-                    <a href="#" class="project-link">
-                        Project Details <span>→</span>
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- Project 2: EventHub -->
-            <article class="project-item reverse">
-
-                <div class="project-image">
-                    <img
-                        src="../assets/images/projects/event.jpg"
-                        alt="EventHub event management website">
-                </div>
-
-                <div class="project-content">
-
-                    <span class="project-number">PROJECT 02</span>
-
-                    <h3>EventHub</h3>
-
-                    <p class="project-type">
-                        Event Management Website
-                    </p>
-
-                    <p class="project-description">
-                        EventHub is a website concept focused on
-                        organizing and presenting event information.
-                        It includes sections for events, organizers,
-                        galleries, documents, and contact information.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>Convex</span>
-                    </div>
-
-                    <a href="#" class="project-link">
-                        Project Details <span>→</span>
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- Project 3: Personal Website -->
-            <article class="project-item">
-
-                <div class="project-image">
-                    <img
-                        src="../assets/images/projects/personal-website.png"
-                        alt="Personal website project">
-                </div>
-
-                <div class="project-content">
-
-                    <span class="project-number">PROJECT 03</span>
-
-                    <h3>Personal Website</h3>
-
-                    <p class="project-type">
-                        Personal Website & Online Presence
-                    </p>
-
-                    <p class="project-description">
-                        This website is my personal space where I present
-                        my background, story, interests, experiences,
-                        photographs, and software development work.
-                        It also helps me practice web design and
-                        frontend development.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-
-                    <a href="#" class="project-link">
-                        You Are Here <span>→</span>
-                    </a>
-
-                </div>
-
-            </article>
-
-        </section>
-
-
-        <!-- Skills Section -->
-        <section class="work-skills">
-
-            <div class="skills-heading">
-
-                <span class="eyebrow">WHAT I USE</span>
-
-                <h2>
-                    Skills behind<br>
-                    <span>my projects.</span>
-                </h2>
-
-                <p>
-                    Through learning and practical development,
-                    I continue building my understanding of
-                    different technologies.
-                </p>
-
-            </div>
-
-
-            <div class="skills-list">
-
-                <div class="skill-row">
-                    <span>01</span>
-                    <h3>HTML & CSS</h3>
-                    <p>Building and styling web interfaces</p>
-                </div>
-
-                <div class="skill-row">
-                    <span>02</span>
-                    <h3>JavaScript</h3>
-                    <p>Adding functionality to web applications</p>
-                </div>
-
-                <div class="skill-row">
-                    <span>03</span>
-                    <h3>React Native</h3>
-                    <p>Developing mobile application interfaces</p>
-                </div>
-
-                <div class="skill-row">
-                    <span>04</span>
-                    <h3>Convex</h3>
-                    <p>Working with backend data and functions</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Closing Section -->
-        <section class="work-closing">
-
-            <span class="eyebrow">ALWAYS BUILDING</span>
-
-            <h2>
-                The next idea<br>
-                starts with learning.
-            </h2>
-
-            <p>
-                Every project teaches me something new.
-                I look forward to creating more meaningful
-                digital experiences.
+            <h2>Selected Projects</h2>
+            <p class="section-description">
+                A brief overview of my academic and personal development work.
             </p>
 
-            <a href="contact.html" class="button button-light">
-                Let's Connect
-            </a>
+            <div class="project-list">
+                <article class="project-item">
+                    <img
+                        class="project-image"
+                        src="../assets/images/projects/logo.png"
+                        alt="BetLink housing request application">
 
+                    <div class="project-content">
+                        <p class="project-number">Project 01</p>
+                        <h3>BetLink</h3>
+                        <p class="project-type">Housing Request Application</p>
+                        <p class="project-description">
+                            BetLink is an application designed to connect tenants
+                            seeking rental housing with landlords responding to
+                            their requests. It aims to make the housing search
+                            process more organized and accessible.
+                        </p>
+                        <ul class="project-technologies">
+                            <li>React Native</li>
+                            <li>Expo</li>
+                            <li>Convex</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-item">
+                    <img
+                        class="project-image"
+                        src="../assets/images/projects/event.jpg"
+                        alt="EventHub event management website">
+
+                    <div class="project-content">
+                        <p class="project-number">Project 02</p>
+                        <h3>EventHub</h3>
+                        <p class="project-type">Event Management Website Concept</p>
+                        <p class="project-description">
+                            EventHub is a website concept for organizing and
+                            presenting event information. It includes sections
+                            for events, organizers, galleries, documents, and
+                            contact information.
+                        </p>
+                        <ul class="project-technologies">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Convex</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-item">
+                    <img
+                        class="project-image"
+                        src="../assets/images/projects/personal-website.png"
+                        alt="Personal website project">
+
+                    <div class="project-content">
+                        <p class="project-number">Project 03</p>
+                        <h3>Personal Website</h3>
+                        <p class="project-type">Personal Website</p>
+                        <p class="project-description">
+                            This website introduces my background, interests,
+                            education, and projects. Developing it has given me
+                            practical experience with web design and frontend
+                            development.
+                        </p>
+                        <ul class="project-technologies">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <a href="../index.html" class="project-link">Visit Website</a>
+                    </div>
+                </article>
+            </div>
         </section>
 
+        <section class="skills-section">
+            <h2>Technologies and Skills</h2>
+            <p>
+                I continue to build my technical knowledge through coursework
+                and practical projects.
+            </p>
+
+            <ul class="skills-list">
+                <li><strong>HTML and CSS</strong><span>Creating and styling web pages</span></li>
+                <li><strong>JavaScript</strong><span>Adding interactivity to websites</span></li>
+                <li><strong>React Native</strong><span>Developing mobile application interfaces</span></li>
+                <li><strong>Convex</strong><span>Working with application data and backend functions</span></li>
+            </ul>
+        </section>
+
+        <section class="work-contact">
+            <h2>Project enquiries</h2>
+            <p>For more information about my work, please get in touch.</p>
+            <a href="contact.html" class="button">Contact Me</a>
+        </section>
     </main>
 
-
-    <!-- Footer -->
     <footer class="footer">
-
         <div class="footer-content">
-
             <div class="footer-about">
-
-                <a href="../index.html" class="logo">
-                    Meron<span>.</span>
-                </a>
-
-                <p>
-                    A personal space to share my story, experiences,
-                    interests, and journey.
-                </p>
-
+                <a href="../index.html" class="logo">Meron<span>.</span></a>
+                <p>A personal space for my education, interests, and work.</p>
             </div>
 
             <div class="footer-column">
                 <h3>Explore</h3>
                 <a href="../index.html">Home</a>
                 <a href="about.html">About</a>
-                <a href="story.html">My Story</a>
                 <a href="journey.html">Journey</a>
             </div>
 
@@ -363,33 +173,22 @@
                 <h3>Discover</h3>
                 <a href="interests.html">Interests</a>
                 <a href="work.html">My Work</a>
-                <a href="contact.html">Contact</a>
+                <a href="dream.html">My Dream</a>
             </div>
 
             <div class="footer-column">
-                <h3>Get in Touch</h3>
+                <h3>Contact</h3>
                 <a href="mailto:smeron659@gmail.com">Email Me</a>
-                <a href="https://www.linkedin.com/in/meron-sisay/">LinkedIn</a>
-                <a href="https://github.com/smeron659-art">GitHub</a>
+                <a href="contact.html">Contact Page</a>
             </div>
-
         </div>
 
         <div class="footer-bottom">
-
-            <p>
-                © <span id="year"></span> Meron Sisay. All rights reserved.
-            </p>
-
-            <p>Designed with purpose.</p>
-
+            <p>&copy; <span id="year"></span> Meron Sisay. All rights reserved.</p>
         </div>
-
     </footer>
-
 
     <script src="../assets/js/main.js"></script>
     <script src="../assets/js/navigation.js"></script>
-
 </body>
 </html>

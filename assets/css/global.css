@@ -1,6 +1,4 @@
 
-/* COLORS */
-
 :root {
     --burgundy: #4B2028;
     --dark-burgundy: #35151C;
@@ -14,8 +12,6 @@
     --border: #E5DACE;
 }
 
-/* GENERAL */
-
 * {
     margin: 0;
     padding: 0;
@@ -27,7 +23,7 @@ html {
 }
 
 body {
-    font-family: "DM Sans", Arial, sans-serif;
+    font-family: Arial, sans-serif;
     background: var(--ivory);
     color: var(--text);
     line-height: 1.7;
@@ -42,8 +38,6 @@ img {
     display: block;
 }
 
-/* HEADER */
-
 .header {
     background: var(--burgundy);
     min-height: 82px;
@@ -55,7 +49,7 @@ img {
 }
 
 .logo {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: Georgia, serif;
     font-size: 29px;
     font-weight: 700;
     color: var(--white);
@@ -65,8 +59,6 @@ img {
 .footer-about span {
     color: var(--gold);
 }
-
-/* NAVIGATION */
 
 .navigation {
     display: flex;
@@ -96,8 +88,6 @@ img {
     background: var(--white);
 }
 
-/* MOBILE MENU BUTTON */
-
 .menu-button {
     display: none;
     background: none;
@@ -106,8 +96,6 @@ img {
     font-size: 27px;
     cursor: pointer;
 }
-
-/* COMMON BUTTON */
 
 .button {
     display: inline-block;
@@ -125,8 +113,6 @@ img {
     transform: translateY(-2px);
 }
 
-/* COMMON SECTION HEADING */
-
 .small-heading {
     color: var(--gold);
     font-size: 11px;
@@ -136,7 +122,7 @@ img {
 }
 
 .section-title h2 {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: Georgia, serif;
     color: var(--burgundy);
     font-size: 38px;
     line-height: 1.3;
@@ -151,8 +137,6 @@ img {
     margin-top: 13px;
     font-size: 14px;
 }
-
-/* FOOTER */
 
 .footer {
     background: var(--dark-burgundy);
@@ -170,7 +154,7 @@ img {
 }
 
 .footer-about h2 {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: Georgia, serif;
     font-size: 28px;
 }
 
