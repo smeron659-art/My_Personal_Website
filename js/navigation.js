@@ -7,7 +7,6 @@ menuButton.addEventListener("click", function () {
     navigation.classList.toggle("show");
 
     const isOpen = navigation.classList.contains("show");
-
     menuButton.setAttribute("aria-expanded", isOpen);
 
 });
